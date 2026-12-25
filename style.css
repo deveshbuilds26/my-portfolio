@@ -46,12 +46,16 @@ section{
     margin:0;
     padding: 30px;
 }
+#project h2{
+    color:#ff7A30;
+}
+
 .project-card{
-    background-color: #1E1E1E;
+     background-color: #1E1E1E;
     padding: 25px;
     border-radius: 15px;
     border:1px solid #ff7A30;
-
+    
 }
 .project-card img{
     width: 400px;
@@ -60,6 +64,7 @@ section{
     margin-top: 20px;
     box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.4);
 }
+
 .project-card:hover{
     transform:translateY(-8px);
     transition: 0.3s;
@@ -117,5 +122,217 @@ section{
     text-align: left;
     padding-left: 20px;
 }
+#education{
+  background-color: #1E1E1E;
+    padding: 25px;
+    border-radius: 15px;
+    border:1px solid #ff7A30;
+    margin: 40px 0;
 
-    
+}
+#education p{
+     font-size: 20px;
+     TEXT-ALIGN: LEFT;
+     line-height: 1.7;
+}
+#education:hover{
+    transform:translateY(-8px);
+    transition: 0.3s;
+    box-Shadow : 0 8px 25px rgba(255, 122, 48, 0.2);
+}
+#education{
+    width: 100%;
+    max-width: 700px;
+    box-sizing: border-box;
+}
+
+#contact {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px;
+    color: #ffffff;
+    box-sizing: border-box;
+}
+
+#contact h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    width: 100%;
+    align-items: stretch;
+}
+
+.contact-content,
+.contact-form {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    padding: 22px;
+    border: 2px solid #e8793f;
+    border-radius: 22px;
+    background-color: #1e1e1e;
+}
+
+.contact-content h3,
+.contact-form h3 {
+    font-size: 24px;
+    color: white;
+    margin-top: 5px;
+    margin-bottom: 25px;
+}
+
+.contact-content p {
+    color: #bdbdbd;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+.contact-content a {
+    color: #e8793f;
+    text-decoration: none;
+}
+
+.contact-content a:hover {
+    text-decoration: underline;
+}
+
+.contact-form form label {
+    display: block;
+    color: #bdbdbd;
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px;
+    margin-bottom: 18px;
+    border: none;
+    border-radius: 10px;
+    background-color: #303030;
+    color: white;
+    font-size: 16px;
+    outline: none;
+}
+
+.contact-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    background-color: #ff7838;
+    color: #171717;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #e9682b;
+}
+
+/* Mobile responsive design */
+@media (max-width: 700px) {
+    #contact {
+        padding: 20px;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+/* ABOUT SECTION */
+
+
+    #about {
+    max-width: 100%;
+    margin: 30px 0;
+    padding: 20px 25px;
+}
+
+
+#about h2 {
+    font-size: 32px;
+    color: white;
+    margin-bottom: 25px;
+}
+
+.about-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+    background-color: #1e1e1e;
+    border: 1px solid #e8793f;
+    border-radius: 18px;
+    padding: 25px;
+}
+
+.about-text {
+    font-size: 24px;
+    line-height: 1.9;
+    color: #bdbdbd;
+}
+
+
+.about-text b {
+    color: #ff7838;
+}
+
+.about-image img {
+
+.about-image {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 14px;
+}
+
+.about-image img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+    border-radius: 14px;
+    border: 1px solid #555;
+    filter: brightness(0.85) saturate(0.75);
+    transition: 0.3s ease;
+}
+
+.about-image img:hover {
+    filter: brightness(1) saturate(1);
+    transform: scale(1.02);
+}
+
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .about-container {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image img {
+        height: 230px;
+    }
+
+    #about {
+        padding: 20px;
+    }
+}
