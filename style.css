@@ -1,0 +1,121 @@
+
+BODY{
+    background-color: #121212;
+    color:white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+nav{
+    background-color: #1E1E1E;
+    padding:20px;
+    display : flex;
+    justify-content: space-between;
+    align-items: center;
+
+
+}
+nav a{
+    color:WHITE;
+     text-decoration: none;
+     margin: 20px;
+     font-size: 16px;
+}
+nav a:focus{
+    outline: 2px solid #ff7A30;
+}
+
+
+
+
+
+nav a:hover{
+    color:#ff7A30;
+    transition : 0.3s
+}
+h1{
+    color: #ff7A30;
+    font-size: 42PX;
+    margin-bottom: 20;
+
+}
+p{
+    color:#A0A0A0;
+    line-height: 1.7;
+}
+section{
+    max-width: 1000PX;
+    margin:0;
+    padding: 30px;
+}
+.project-card{
+    background-color: #1E1E1E;
+    padding: 25px;
+    border-radius: 15px;
+    border:1px solid #ff7A30;
+
+}
+.project-card img{
+    width: 400px;
+    height: 400px;
+    border-radius: 12px;
+    margin-top: 20px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.4);
+}
+.project-card:hover{
+    transform:translateY(-8px);
+    transition: 0.3s;
+    box-Shadow : 0 8px 25px rgba(255, 122, 48, 0.2);
+}
+.project-card h3{
+    color:#ff7A30;
+    margin-bottom: 24px;
+    font-size: 25px;
+}
+.project-card img{
+    width: 100%;
+    height: auto;max-width: 400px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+.project-card a{
+    color:#ff7A30;
+    text-decoration: none;
+    font-size: 20px;
+    transition: 0.3s ease;
+}
+.project-card a:hover{
+    color:white;
+    text-decoration: underline;
+}
+.project-card {
+    width: 100%;
+    max-width: 700px;
+    box-sizing: border-box;
+}
+#skills >UL{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200PX, 1fr));
+    gap: 15px;
+}
+#skills>ul>li{
+    background-color: #1E1E1E;
+    padding: 15px;
+    border: 1px solid #ff7A30;
+    text-align: center;
+    font-size: 18px;
+    border-radius: 15px;
+    list-style-type: none;
+}
+#skills>ul>li:hover{
+    transform: translateY(-8px);
+    transition: 0.3s;
+    box-shadow: 0 8px 25px rgba(255, 122, 48, 0.2);
+    min-height: 150px;
+    box-sizing: border-box;
+}
+#skills>ul>li>ul{
+    margin-top: 10px;
+    text-align: left;
+    padding-left: 20px;
+}
+
+    
